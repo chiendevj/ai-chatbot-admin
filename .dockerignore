@@ -1,0 +1,22 @@
+# Ignore node_modules ở host, chỉ dùng node_modules trong container
+node_modules
+npm-debug.log
+yarn-error.log
+package-lock.json
+
+# Next.js build output
+.next
+out
+
+# Git
+.git
+.gitignore
+
+# Docker
+Dockerfile*
+docker-compose*
+
+#Readme
+README.md
+
+

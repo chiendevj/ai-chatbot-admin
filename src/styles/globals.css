@@ -1,0 +1,48 @@
+@import "tailwindcss";
+@theme {
+  --dark-mode: false;
+}
+
+@custom-variant dark (&:where([data-theme=dark], [data-theme=dark] *));
+select {
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  appearance: none;
+}
+
+select::-ms-expand {
+  display: none;
+}
+
+.hidden-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+/* Hide scrollbar for IE, Edge and Firefox */
+.hidden-scrollbar {
+  -ms-overflow-style: none; /* IE and Edge */
+  scrollbar-width: none; /* Firefox */
+}
+
+input[type="password"]::-ms-reveal,
+input[type="password"]::-ms-clear {
+  display: none;
+}
+
+.highlight {
+  animation: shake 0.5s ease-in-out 1;
+  background-color: rgba(144, 182, 56, 0.15);
+  box-shadow: 0 4px 10px rgba(138, 167, 43, 0.3);
+  transition:
+    background-color 0.3s ease,
+    box-shadow 0.3s ease;
+  border-color: rgba(120, 159, 29, 0.15);
+  color: #171717;
+}
+
+.h-dvh {
+  height: calc(100vh - 3 * 24px - 28px);
+}
+div:has(#message-page) {
+  padding: 0;
+}
